@@ -16,7 +16,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Prepare OpenAPI Spec — Combine
-        uses: stainless-api/upload-openapi-spec-action/prepare/combine@sam/add-redocly-action
+        uses: stainless-api/upload-openapi-spec-action/prepare/combine
         with:
           input_files: 'openapi/*.json'
           output_path: './combined-openapi.json'
